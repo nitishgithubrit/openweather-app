@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Weather App</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" placeholder="Search for a city..." class="search-bar">
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+            <button class="location-btn"><i class="fas fa-location-arrow"></i></button>
+        </div>
+
+        <div class="weather-container">
+            <div class="weather-header">
+                <div class="city-name">Loading...</div>
+                <div class="date">-</div>
+            </div>
+
+            <div class="weather-main">
+                <div class="temperature">- °C</div>
+                <div class="weather-icon">
+                    <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="Weather Icon">
+                </div>
+                <div class="weather-description">-</div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail">
+                    <i class="fas fa-temperature-high"></i>
+                    <span class="detail-label">Feels Like</span>
+                    <span class="feels-like">- °C</span>
+                </div>
+                <div class="detail">
+                    <i class="fas fa-tint"></i>
+                    <span class="detail-label">Humidity</span>
+                    <span class="humidity">- %</span>
+                </div>
+                <div class="detail">
+                    <i class="fas fa-wind"></i>
+                    <span class="detail-label">Wind Speed</span>
+                    <span class="wind-speed">- m/s</span>
+                </div>
+                <div class="detail">
+                    <i class="fas fa-compress-arrows-alt"></i>
+                    <span class="detail-label">Pressure</span>
+                    <span class="pressure">- hPa</span>
+                </div>
+            </div>
+
+            <div class="unit-toggle">
+                <button class="unit-btn active" data-unit="metric">°C</button>
+                <button class="unit-btn" data-unit="imperial">°F</button>
+            </div>
+        </div>
+
+        <div class="forecast-container">
+            <h3>5-Day Forecast</h3>
+            <div class="forecast-items">
+                <!-- Forecast items will be added dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
